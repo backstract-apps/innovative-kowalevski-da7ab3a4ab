@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: innovative-kowalevski-da7ab3a4ab-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: innovative-kowalevski-da7ab3a4ab
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
